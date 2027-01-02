@@ -45,9 +45,6 @@ for this. Using CURLOPT_VERBOSE(3) or CURLOPT_DEBUGFUNCTION(3) displays a
 warning, but that is the only visible feedback you get about this possibly
 lethal situation.
 
-Cookies are imported in the Set-Cookie format without a domain name are not
-exported by this option.
-
 The application does not have to keep the string around after setting this
 option.
 
